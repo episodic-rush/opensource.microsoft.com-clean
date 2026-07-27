@@ -21,7 +21,7 @@
     "@axe-core/playwright": "^4.12.1",
     "@eslint/eslintrc": "^3",
     "@playwright/test": "^1.61.1",
-    "@types/node": "25.3.0",
+    "@types/node": "26.1.2",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "@types/supertest": "^7.2.1",
